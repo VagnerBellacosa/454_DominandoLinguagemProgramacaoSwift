@@ -1,0 +1,17 @@
+[0/1] Planning build
+Building for debugging...
+[0/3] Write swift-version--1BA0962812E73E12.txt
+Build of product 'bank-demo' complete! (0.12s)
+T1 | OK
+T2 | OK
+T3 | OK
+T4 | insufficientFunds
+T3 | duplicateID
+T5 | invalidAmount
+Hades: R$ 5250,00 | sem email
+Alice: R$ 10500,00 | sem email
+Aceitas: 3/6 | RC=4
+Concorrentes: 20/20
+Saldo final: R$ 5270,00
+Tarifas POP (centavos): [1000, 0]
+Tarifas POO (centavos): [1000, 0]

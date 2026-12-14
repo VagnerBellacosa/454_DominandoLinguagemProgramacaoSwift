@@ -1,0 +1,73 @@
+Building for debugging...
+[0/17] Write sources
+[3/17] Write swift-version--1BA0962812E73E12.txt
+[5/19] Emitting module BankCore
+[6/19] Compiling BankCore Bank.swift
+[7/20] Wrapping AST for BankCore for debugging
+[9/24] Emitting module BankCLI
+[10/24] Compiling BankCLI main.swift
+[11/25] Wrapping AST for BankCLI for debugging
+[12/25] Write Objects.LinkFileList
+[14/25] Emitting module BankCoreTests
+[15/25] Compiling BankCoreTests BankTests.swift
+[16/26] /mnt/data/swift-enterprise-banking-academy/.build/x86_64-unknown-linux-gnu/debug/SwiftEnterpriseBankingAcademyPackageDiscoveredTests.derived/all-discovered-tests.swift
+[17/26] Write sources
+[18/26] Wrapping AST for BankCoreTests for debugging
+[19/29] Linking bank-demo
+[21/29] Emitting module SwiftEnterpriseBankingAcademyPackageDiscoveredTests
+[22/29] Compiling SwiftEnterpriseBankingAcademyPackageDiscoveredTests BankCoreTests.swift
+[23/29] Compiling SwiftEnterpriseBankingAcademyPackageDiscoveredTests all-discovered-tests.swift
+[24/30] /mnt/data/swift-enterprise-banking-academy/.build/x86_64-unknown-linux-gnu/debug/SwiftEnterpriseBankingAcademyPackageTests.derived/runner.swift
+[25/30] Write sources
+[26/30] Wrapping AST for SwiftEnterpriseBankingAcademyPackageDiscoveredTests for debugging
+[28/32] Compiling SwiftEnterpriseBankingAcademyPackageTests runner.swift
+[29/32] Emitting module SwiftEnterpriseBankingAcademyPackageTests
+[30/33] Wrapping AST for SwiftEnterpriseBankingAcademyPackageTests for debugging
+[31/33] Write Objects.LinkFileList
+[32/33] Linking SwiftEnterpriseBankingAcademyPackageTests.xctest
+Build complete! (8.02s)
+Test Suite 'All tests' started at 2026-12-14 01:40:48.361
+Test Suite 'debug.xctest' started at 2026-12-14 01:40:48.367
+Test Suite 'BankTests' started at 2026-12-14 01:40:48.367
+Test Case 'BankTests.testAccountValidation' started at 2026-12-14 01:40:48.367
+Test Case 'BankTests.testAccountValidation' passed (0.001 seconds)
+Test Case 'BankTests.testBatch' started at 2026-12-14 01:40:48.368
+Test Case 'BankTests.testBatch' passed (0.0 seconds)
+Test Case 'BankTests.testConcurrency' started at 2026-12-14 01:40:48.369
+Test Case 'BankTests.testConcurrency' passed (0.001 seconds)
+Test Case 'BankTests.testConcurrentDuplicate' started at 2026-12-14 01:40:48.369
+Test Case 'BankTests.testConcurrentDuplicate' passed (0.0 seconds)
+Test Case 'BankTests.testDeposit' started at 2026-12-14 01:40:48.369
+Test Case 'BankTests.testDeposit' passed (0.0 seconds)
+Test Case 'BankTests.testDuplicate' started at 2026-12-14 01:40:48.370
+Test Case 'BankTests.testDuplicate' passed (0.101 seconds)
+Test Case 'BankTests.testInsufficient' started at 2026-12-14 01:40:48.470
+Test Case 'BankTests.testInsufficient' passed (0.0 seconds)
+Test Case 'BankTests.testInvalidAmount' started at 2026-12-14 01:40:48.470
+Test Case 'BankTests.testInvalidAmount' passed (0.0 seconds)
+Test Case 'BankTests.testInvalidID' started at 2026-12-14 01:40:48.471
+Test Case 'BankTests.testInvalidID' passed (0.0 seconds)
+Test Case 'BankTests.testMissingTarget' started at 2026-12-14 01:40:48.471
+Test Case 'BankTests.testMissingTarget' passed (0.0 seconds)
+Test Case 'BankTests.testOverflow' started at 2026-12-14 01:40:48.471
+Test Case 'BankTests.testOverflow' passed (0.0 seconds)
+Test Case 'BankTests.testPolicies' started at 2026-12-14 01:40:48.471
+Test Case 'BankTests.testPolicies' passed (0.0 seconds)
+Test Case 'BankTests.testRepository' started at 2026-12-14 01:40:48.471
+Test Case 'BankTests.testRepository' passed (0.0 seconds)
+Test Case 'BankTests.testSameAccount' started at 2026-12-14 01:40:48.472
+Test Case 'BankTests.testSameAccount' passed (0.0 seconds)
+Test Case 'BankTests.testTransfer' started at 2026-12-14 01:40:48.472
+Test Case 'BankTests.testTransfer' passed (0.0 seconds)
+Test Case 'BankTests.testWithdrawal' started at 2026-12-14 01:40:48.472
+Test Case 'BankTests.testWithdrawal' passed (0.0 seconds)
+Test Suite 'BankTests' passed at 2026-12-14 01:40:48.472
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.105 (0.105) seconds
+Test Suite 'debug.xctest' passed at 2026-12-14 01:40:48.472
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.105 (0.105) seconds
+Test Suite 'All tests' passed at 2026-12-14 01:40:48.472
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.105 (0.105) seconds
+◇ Test run started.
+↳ Testing Library Version: 6.2.1 (c9d57c83568b06d)
+↳ Target Platform: x86_64-unknown-linux-gnu
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
